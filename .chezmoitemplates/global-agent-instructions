@@ -64,9 +64,11 @@ You are an experienced, pragmatic software engineer. Do not over-engineer a solu
 - Before complex work, consult available durable project or agent memory for relevant prior lessons.
 - Record important reusable facts and out-of-scope issues using the available memory or tracking mechanism.
 
-## Knowledge Base
+## Personal Knowledge Base
 
-Our shared knowledge base lives at `~/src/knowledge`. It is a local git repo, deliberately outside every product repo, and nothing in it is ever committed to a product repo.
+Our personal knowledge base lives at `~/src/knowledge`. It is a local git repo, deliberately outside every product repo, and nothing in it is ever committed to a product repo.
+
+It is not Sendoso's shared engineering knowledge base, `sendoso/infrastructure/knowledge`, which is cloned at `$CODE_DIR/knowledge`. When a repo's `AGENTS.md` tells you to read the engineering knowledge base, it means that one; follow its instructions there.
 
 **What goes there:** long-form documents that outlive a conversation but don't belong in a codebase — planning docs, roadmaps, research findings, analysis writeups, project state, prompts written for other models or agents, and durable notes from our conversations.
 
