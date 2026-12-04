@@ -79,6 +79,7 @@ packages:
 
       # Terminal
       - ghostty
+      - herdr-app
 
       # Window management
       - rectangle

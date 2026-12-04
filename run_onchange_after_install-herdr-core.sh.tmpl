@@ -1,0 +1,11 @@
+{{- if eq .chezmoi.os "darwin" -}}
+#!/usr/bin/env bash
+# Install herdr-core (hc), which runs the terminals the Herdr app (herdr-app
+# cask) shows. The upstream installer puts it in ~/.local/bin/herdr-core as
+# Herdr Core.app, with an hc link beside it. Not pinned: hc updates itself
+# (hc update) and the installer refuses to downgrade, so skip it once present.
+set -euo pipefail
+
+[[ -x "$HOME/.local/bin/herdr-core" ]] && exit 0
+curl -fsSL https://releases.herdr.dev/core/install.sh | sh
+{{ end -}}
