@@ -48,7 +48,7 @@ You are an experienced, pragmatic software engineer. Do not over-engineer a solu
 
 - If a project is not already a git repository, ask before initializing one.
 - At the start of work, check for pre-existing uncommitted changes and keep them separate from the current task.
-- Track non-trivial work in git, but leave staging and commits to Jesse unless asked otherwise.
+- Track non-trivial work in git.
 - Never skip, evade, or disable pre-commit hooks.
 - Do not use `git add -A` without first checking `git status`.
 
